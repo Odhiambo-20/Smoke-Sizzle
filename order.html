@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Online Ordering - Smoke and Sizzle | Order Food Online Sydney</title>
+    <meta name="description" content="Order premium food online from Smoke and Sizzle. Fast delivery and pickup available across Sydney locations.">
+    <link rel="stylesheet" href="styles/main.css">
+    <link rel="stylesheet" href="styles/order.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+        <nav class="nav">
+            <div class="nav-container">
+                <div class="nav-logo">
+                    <img src="https://images.pexels.com/photos/735869/pexels-photo-735869.jpeg?auto=compress&cs=tinysrgb&w=100&h=100" alt="Smoke and Sizzle Logo" class="logo">
+                    <span class="logo-text">Smoke & Sizzle</span>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="menu.html" class="nav-link">Menu</a></li>
+                    <li><a href="order.html" class="nav-link active">Order Online</a></li>
+                    <li><a href="reservations.html" class="nav-link">Reservations</a></li>
+                    <li><a href="locations.html" class="nav-link">Locations</a></li>
+                    <li><a href="contact.html" class="nav-link">Contact</a></li>
+                </ul>
+                <div class="nav-toggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="main-content">
+        <section class="order-hero">
+            <div class="container">
+                <h1 class="page-title">Online Ordering</h1>
+                <p class="page-subtitle">Order your favorite dishes for pickup or delivery</p>
+            </div>
+        </section>
+
+        <div class="order-container">
+            <div class="order-content">
+                <div class="order-options">
+                    <div class="delivery-options">
+                        <h3>Order Type</h3>
+                        <div class="option-buttons">
+                            <button class="option-btn active" data-type="delivery">🚚 Delivery</button>
+                            <button class="option-btn" data-type="pickup">🏃 Pickup</button>
+                        </div>
+                    </div>
+
+                    <div class="location-selector">
+                        <h3>Select Location</h3>
+                        <select class="location-select">
+                            <option value="cbd">CBD - 123 George Street</option>
+                            <option value="bondi">Bondi - 456 Campbell Parade</option>
+                            <option value="manly">Manly - 789 The Corso</option>
+                            <option value="parramatta">Parramatta - 321 Church Street</option>
+                        </select>
+                    </div>
+
+                    <div class="time-selector">
+                        <h3>Delivery/Pickup Time</h3>
+                        <div class="time-options">
+                            <button class="time-btn active">ASAP (30-45 min)</button>
+                            <button class="time-btn">12:30 PM</button>
+                            <button class="time-btn">1:00 PM</button>
+                            <button class="time-btn">1:30 PM</button>
+                            <button class="time-btn">2:00 PM</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-section">
+                    <h2>Order Menu</h2>
+                    <div class="menu-categories">
+                        <button class="category-btn active" data-category="all">All Items</button>
+                        <button class="category-btn" data-category="appetizers">Appetizers</button>
+                        <button class="category-btn" data-category="mains">Mains</button>
+                        <button class="category-btn" data-category="steaks">Steaks</button>
+                        <button class="category-btn" data-category="desserts">Desserts</button>
+                    </div>
+
+                    <div class="order-menu-grid" id="orderMenuGrid">
+                        <!-- Menu items will be populated by JavaScript -->
+                    </div>
+                </div>
+            </div>
+
+            <div class="cart-sidebar">
+                <div class="cart-header">
+                    <h3>Your Order</h3>
+                    <span class="cart-count">0 items</span>
+                </div>
+                <div class="cart-items" id="cartItems">
+                    <div class="empty-cart">
+                        <p>Your cart is empty</p>
+                        <p>Add items from the menu to get started</p>
+                    </div>
+                </div>
+                <div class="cart-summary" id="cartSummary" style="display: none;">
+                    <div class="summary-row">
+                        <span>Subtotal:</span>
+                        <span id="subtotal">$0.00</span>
+                    </div>
+                    <div class="summary-row">
+                        <span>Delivery Fee:</span>
+                        <span id="deliveryFee">$5.00</span>
+                    </div>
+                    <div class="summary-row">
+                        <span>GST (10%):</span>
+                        <span id="gst">$0.00</span>
+                    </div>
+                    <div class="summary-row total">
+                        <span>Total:</span>
+                        <span id="total">$0.00</span>
+                    </div>
+                </div>
+                <div class="cart-actions">
+                    <button class="btn btn-primary cart-btn" id="checkoutBtn" disabled>
+                        Proceed to Checkout
+                    </button>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Contact Info</h3>
+                    <p>📧 info@smokeandsizzle.com.au</p>
+                    <p>📞 (02) 9555-0123</p>
+                    <p>📍 Multiple Sydney Locations</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="menu.html">Our Menu</a></li>
+                        <li><a href="reservations.html">Reservations</a></li>
+                        <li><a href="events.html">Private Events</a></li>
+                        <li><a href="careers.html">Careers</a></li>
+                         <li><a href="gallery.html">Gallery</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Follow Us</h3>
+                    <div class="social-links">
+
+                         <a href="https://instagram.com/smokeandsizzle" target="_blank" class="social-link">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+                                </svg>
+                                Instagram
+                        </a><br>
+                        <a href="https://facebook.com/smokeandsizzle" target="_blank" class="social-link">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
+                                </svg>
+                                Facebook
+                        </a><br>
+                        <a href="https://youtube.com/smokeandsizzle" target="_blank" class="social-link">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/>
+                                </svg>
+                                YouTube
+                        </a>    
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3>Newsletter</h3>
+                    <p>Subscribe for special offers and news</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Your email">
+                        <button type="submit">Subscribe</button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Smoke and Sizzle. All rights reserved. Serving Sydney since 1992.</p>
+            </div>
+        </div>
+    </footer>
+
+    <div id="chatbot" class="chatbot">
+        <div class="chatbot-header">
+            <h4>How can we help?</h4>
+            <button class="chatbot-close">&times;</button>
+        </div>
+        <div class="chatbot-body">
+            <div class="chat-message bot-message">
+                Hello! Welcome to Smoke and Sizzle. How can I assist you today?
+            </div>
+        </div>
+        <div class="chatbot-footer">
+            <input type="text" placeholder="Type your message..." class="chat-input">
+            <button class="chat-send">Send</button>
+        </div>
+    </div>
+
+    <button class="chatbot-toggle">💬</button>
+
+    <script src="js/main.js"></script>
+    <script src="js/order.js"></script>
+</body>
+</html>

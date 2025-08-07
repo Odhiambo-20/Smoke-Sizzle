@@ -1,0 +1,151 @@
+.locations-hero {
+    background: linear-gradient(135deg, var(--neutral-800) 0%, var(--neutral-900) 100%);
+    color: white;
+    padding: 90px 0;
+    text-align: center;
+}
+
+.locations-section {
+    padding: 60px 0;
+    background: var(--neutral-50);
+}
+
+.locations-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+    gap: 32px;
+}
+
+.location-card {
+    background: white;
+    border-radius: var(--border-radius);
+    overflow: hidden;
+    box-shadow: var(--shadow-md);
+    transition: var(--transition);
+}
+
+.location-card:hover {
+    transform: translateY(-8px);
+    box-shadow: var(--shadow-xl);
+}
+
+.location-image {
+    height: 200px;
+    overflow: hidden;
+}
+
+.location-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: var(--transition);
+}
+
+.location-card:hover .location-image img {
+    transform: scale(1.1);
+}
+
+.location-content {
+    padding: 24px;
+}
+
+.location-content h3 {
+    font-family: var(--font-primary);
+    font-size: 24px;
+    margin-bottom: 16px;
+    color: var(--neutral-900);
+}
+
+.location-details p {
+    margin-bottom: 8px;
+    color: var(--neutral-700);
+}
+
+.hours-list {
+    list-style: none;
+    padding: 0;
+    margin: 8px 0 24px 0;
+}
+
+.hours-list li {
+    padding: 2px 0;
+    color: var(--neutral-600);
+    font-size: 14px;
+}
+
+.location-actions {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.location-actions .btn {
+    flex: 1;
+    min-width: 120px;
+}
+
+.map-section {
+    padding: 60px 0;
+    background: white;
+}
+
+.map-container {
+    margin-top: 32px;
+    border-radius: var(--border-radius);
+    overflow: hidden;
+    box-shadow: var(--shadow-lg);
+}
+
+.map {
+    width: 100%;
+    height: 400px;
+    background: var(--neutral-200);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--neutral-600);
+    font-size: 18px;
+    border-radius: var(--border-radius);
+}
+
+/* Google Maps Integration */
+.gmap-frame {
+    width: 100%;
+    height: 400px;
+    border: none;
+    border-radius: var(--border-radius);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .locations-grid {
+        grid-template-columns: 1fr;
+        gap: 24px;
+    }
+
+    .location-actions {
+        flex-direction: column;
+    }
+
+    .location-actions .btn {
+        width: 100%;
+    }
+
+    .map {
+        height: 300px;
+    }
+
+    .page-title {
+        font-size: 36px;
+    }
+}
+
+@media (max-width: 480px) {
+    .location-content {
+        padding: 20px;
+    }
+
+    .location-content h3 {
+        font-size: 20px;
+    }
+}

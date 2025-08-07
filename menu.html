@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Menu - Smoke and Sizzle | Premium Sydney Restaurant</title>
+    <meta name="description" content="Explore our exquisite menu featuring premium steaks, fresh seafood, and innovative dishes at Smoke and Sizzle restaurant.">
+    <link rel="stylesheet" href="styles/main.css">
+    <link rel="stylesheet" href="styles/menu.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+        <nav class="nav">
+            <div class="nav-container">
+                <div class="nav-logo">
+                    <img src="https://images.pexels.com/photos/735869/pexels-photo-735869.jpeg?auto=compress&cs=tinysrgb&w=100&h=100" alt="Smoke and Sizzle Logo" class="logo">
+                    <span class="logo-text">Smoke & Sizzle</span>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="menu.html" class="nav-link active">Menu</a></li>
+                    <li><a href="order.html" class="nav-link">Order Online</a></li>
+                    <li><a href="reservations.html" class="nav-link">Reservations</a></li>
+                    <li><a href="locations.html" class="nav-link">Locations</a></li>
+                    <li><a href="contact.html" class="nav-link">Contact</a></li>
+                </ul>
+                <div class="nav-toggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="main-content">
+        <section class="menu-hero">
+            <div class="container">
+                <h1 class="page-title">Our Exquisite Menu</h1>
+                <p class="page-subtitle">Carefully crafted dishes using the finest ingredients</p>
+            </div>
+        </section>
+
+        <section class="menu-filters">
+            <div class="container">
+                <div class="filter-buttons">
+                    <button class="filter-btn active" data-category="all">All</button>
+                    <button class="filter-btn" data-category="appetizers">Appetizers</button>
+                    <button class="filter-btn" data-category="mains">Main Courses</button>
+                    <button class="filter-btn" data-category="steaks">Premium Steaks</button>
+                    <button class="filter-btn" data-category="seafood">Fresh Seafood</button>
+                    <button class="filter-btn" data-category="desserts">Desserts</button>
+                    <button class="filter-btn" data-category="beverages">Beverages</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="menu-content">
+            <div class="container">
+                <div class="menu-grid" id="menuGrid">
+                    <!-- Appetizers -->
+                    <div class="menu-item" data-category="appetizers">
+                        <div class="menu-item-image">
+                            <img src="https://images.pexels.com/photos/1049626/pexels-photo-1049626.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Truffle Arancini">
+                        </div>
+                        <div class="menu-item-content">
+                            <h3>Truffle Arancini</h3>
+                            <p>Crispy risotto balls filled with truffle and parmesan, served with garlic aioli</p>
+                            <div class="menu-item-footer">
+                                <span class="price">$18</span>
+                                <button class="add-to-cart" data-item="truffle-arancini" data-price="18">Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="menu-item" data-category="appetizers">
+                        <div class="menu-item-image">
+                            <img src="https://images.pexels.com/photos/1397308/pexels-photo-1397308.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Seared Scallops">
+                        </div>
+                        <div class="menu-item-content">
+                            <h3>Seared Scallops</h3>
+                            <p>Pan-seared scallops with cauliflower puree and pancetta chips</p>
+                            <div class="menu-item-footer">
+                                <span class="price">$24</span>
+                                <button class="add-to-cart" data-item="seared-scallops" data-price="24">Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Main Courses -->
+                    <div class="menu-item" data-category="mains">
+                        <div class="menu-item-image">
+                            <img src="https://images.pexels.com/photos/1639565/pexels-photo-1639565.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Duck Confit">
+                        </div>
+                        <div class="menu-item-content">
+                            <h3>Duck Confit</h3>
+                            <p>Slow-cooked duck leg with roasted vegetables and orange glaze</p>
+                            <div class="menu-item-footer">
+                                <span class="price">$42</span>
+                                <button class="add-to-cart" data-item="duck-confit" data-price="42">Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="menu-item" data-category="mains">
+                        <div class="menu-item-image">
+                            <img src="https://images.pexels.com/photos/1435904/pexels-photo-1435904.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Lamb Rack">
+                        </div>
+                        <div class="menu-item-content">
+                            <h3>Herb-Crusted Lamb Rack</h3>
+                            <p>Premium lamb rack with rosemary crust, mint jelly, and seasonal vegetables</p>
+                            <div class="menu-item-footer">
+                                <span class="price">$48</span>
+                                <button class="add-to-cart" data-item="lamb-rack" data-price="48">Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Premium Steaks -->
+                    <div class="menu-item" data-category="steaks">
+                        <div class="menu-item-image">
+                            <img src="https://images.pexels.com/photos/361184/asparagus-steak-veal-steak-veal-361184.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Wagyu Ribeye">
+                        </div>
+                        <div class="menu-item-content">
+                            <h3>Wagyu Ribeye</h3>
+                            <p>Premium grade 9+ Wagyu ribeye, grilled to perfection with garlic butter</p>
+                            <div class="menu-item-footer">
+                                <span class="price">$85</span>
+                                <button class="add-to-cart" data-item="wagyu-ribeye" data-price="85">Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="menu-item" data-category="steaks">
+                        <div class="menu-item-image">
+                            <img src="https://images.pexels.com/photos/793785/pexels-photo-793785.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Porterhouse">
+                        </div>
+                        <div class="menu-item-content">
+                            <h3>Dry-Aged Porterhouse</h3>
+                            <p>28-day dry-aged porterhouse steak with truffle mashed potatoes</p>
+                            <div class="menu-item-footer">
+                                <span class="price">$65</span>
+                                <button class="add-to-cart" data-item="porterhouse" data-price="65">Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Fresh Seafood -->
+                    <div class="menu-item" data-category="seafood">
+                        <div class="menu-item-image">
+                            <img src="https://images.pexels.com/photos/725991/pexels-photo-725991.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Grilled Salmon">
+                        </div>
+                        <div class="menu-item-content">
+                            <h3>Atlantic Salmon</h3>
+                            <p>Grilled Atlantic salmon with lemon herb butter and roasted asparagus</p>
+                            <div class="menu-item-footer">
+                                <span class="price">$36</span>
+                                <button class="add-to-cart" data-item="salmon" data-price="36">Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="menu-item" data-category="seafood">
+                        <div class="menu-item-image">
+                            <img src="https://images.pexels.com/photos/1527603/pexels-photo-1527603.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Lobster Thermidor">
+                        </div>
+                        <div class="menu-item-content">
+                            <h3>Lobster Thermidor</h3>
+                            <p>Fresh lobster in creamy sauce with cheese, served with garlic bread</p>
+                            <div class="menu-item-footer">
+                                <span class="price">$58</span>
+                                <button class="add-to-cart" data-item="lobster-thermidor" data-price="58">Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Desserts -->
+                    <div class="menu-item" data-category="desserts">
+                        <div class="menu-item-image">
+                            <img src="https://images.pexels.com/photos/1099680/pexels-photo-1099680.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Chocolate Souffle">
+                        </div>
+                        <div class="menu-item-content">
+                            <h3>Dark Chocolate Soufflé</h3>
+                            <p>Rich dark chocolate soufflé with vanilla bean ice cream</p>
+                            <div class="menu-item-footer">
+                                <span class="price">$16</span>
+                                <button class="add-to-cart" data-item="chocolate-souffle" data-price="16">Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="menu-item" data-category="desserts">
+                        <div class="menu-item-image">
+                            <img src="https://images.pexels.com/photos/1098592/pexels-photo-1098592.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Tiramisu">
+                        </div>
+                        <div class="menu-item-content">
+                            <h3>Classic Tiramisu</h3>
+                            <p>Traditional Italian tiramisu with espresso-soaked ladyfingers</p>
+                            <div class="menu-item-footer">
+                                <span class="price">$14</span>
+                                <button class="add-to-cart" data-item="tiramisu" data-price="14">Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Beverages -->
+                    <div class="menu-item" data-category="beverages">
+                        <div class="menu-item-image">
+                            <img src="https://images.pexels.com/photos/434311/pexels-photo-434311.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Wine Selection">
+                        </div>
+                        <div class="menu-item-content">
+                            <h3>Premium Wine Selection</h3>
+                            <p>Curated selection of Australian and international wines</p>
+                            <div class="menu-item-footer">
+                                <span class="price">$12-85</span>
+                                <button class="add-to-cart" data-item="wine" data-price="12">View List</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="menu-item" data-category="beverages">
+                        <div class="menu-item-image">
+                            <img src="https://images.pexels.com/photos/338713/pexels-photo-338713.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Craft Cocktails">
+                        </div>
+                        <div class="menu-item-content">
+                            <h3>Signature Cocktails</h3>
+                            <p>Handcrafted cocktails made with premium spirits and fresh ingredients</p>
+                            <div class="menu-item-footer">
+                                <span class="price">$16-22</span>
+                                <button class="add-to-cart" data-item="cocktails" data-price="16">View Menu</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Contact Info</h3>
+                    <p>📧 info@smokeandsizzle.com.au</p>
+                    <p>📞 (02) 9555-0123</p>
+                    <p>📍 Multiple Sydney Locations</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="menu.html">Our Menu</a></li>
+                        <li><a href="reservations.html">Reservations</a></li>
+                        <li><a href="events.html">Private Events</a></li>
+                        <li><a href="careers.html">Careers</a></li>
+                         <li><a href="gallery.html">Gallery</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Follow Us</h3>
+                    <div class="social-links">
+                        <a href="https://instagram.com/smokeandsizzle" target="_blank" class="social-link">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+                                </svg>
+                                Instagram
+                        </a><br>
+                        <a href="https://facebook.com/smokeandsizzle" target="_blank" class="social-link">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
+                                </svg>
+                                Facebook
+                        </a><br>
+                        <a href="https://youtube.com/smokeandsizzle" target="_blank" class="social-link">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/>
+                                </svg>
+                                YouTube
+                        </a>    
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3>Newsletter</h3>
+                    <p>Subscribe for special offers and news</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Your email">
+                        <button type="submit">Subscribe</button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Smoke and Sizzle. All rights reserved. Serving Sydney since 1992.</p>
+            </div>
+        </div>
+    </footer>
+
+    <div id="chatbot" class="chatbot">
+        <div class="chatbot-header">
+            <h4>How can we help?</h4>
+            <button class="chatbot-close">&times;</button>
+        </div>
+        <div class="chatbot-body">
+            <div class="chat-message bot-message">
+                Hello! Welcome to Smoke and Sizzle. How can I assist you today?
+            </div>
+        </div>
+        <div class="chatbot-footer">
+            <input type="text" placeholder="Type your message..." class="chat-input">
+            <button class="chat-send">Send</button>
+        </div>
+    </div>
+
+    <button class="chatbot-toggle">💬</button>
+
+    <script src="js/main.js"></script>
+    <script src="js/menu.js"></script>
+</body>
+</html>
